@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hello, I am Mohammed Tifour, a passionate backend developer focusing on mastering back-end technologies. My journey is guided by a strong aspiration to craft robust and efficient applications.<br><br>I have been immersing myself in various technologies, with a particular emphasis on JavaScript, TypeScript, Node.js, Express, and Mongoose. It's a thrilling learning process, and I'm eager to continue expanding my skills.<br><br>As a backend developer at Logal Doctrine, every day brings new challenges and opportunities for growth. I'm enthusiastic about contributing to the innovative projects at Logal Doctrine and look forward to the exciting developments ahead.
+Hello, I am Mohammed Tifour, Backend engineer with 3 years of experience in Node.js and TypeScript, currently at Legal Doctrine. I build REST and gRPC services, work with MongoDB and real-time systems, and care about testing.
 
 
 ## 🌐 Socials:
